@@ -1,4 +1,4 @@
-# Conan output / pkg-config files
+# Conan output / CMake generator files
 /build/
 
 # Build artifacts
