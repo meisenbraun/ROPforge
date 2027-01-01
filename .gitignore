@@ -1,5 +1,6 @@
 # Conan output / CMake generator files
 /build/
+/CMakeUserPresets.json
 
 # Build artifacts
 /ropforge
