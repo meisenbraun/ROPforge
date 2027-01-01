@@ -1,0 +1,7 @@
+# Conan output / pkg-config files
+/build/
+
+# Build artifacts
+/ropforge
+/test_target
+*.o

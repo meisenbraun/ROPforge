@@ -1,0 +1,8 @@
+[requires]
+zydis/4.1.1
+
+[generators]
+PkgConfigDeps
+
+[options]
+zydis/*:shared=False
