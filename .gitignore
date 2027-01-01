@@ -1,8 +1,56 @@
-# Conan output / CMake generator files
+# --- Build & dependency output ---
+# CMake / Conan generate these into the build tree; never commit them.
 /build/
-/CMakeUserPresets.json
+build/
+cmake-build-*/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
 
-# Build artifacts
+# Conan local output (if generated outside /build)
+conan.lock
+conanbuild*
+conanrun*
+deactivate_conan*
+graph_info.json
+conan_toolchain.cmake
+conandeps_legacy.cmake
+
+# --- Project binaries ---
 /ropforge
 /test_target
+
+# --- Compiled object / library / executable files ---
 *.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.elf
+
+# --- Debug info ---
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+.clangd/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
