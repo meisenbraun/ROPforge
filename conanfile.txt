@@ -1,0 +1,9 @@
+[requires]
+zydis/4.1.1
+
+[generators]
+CMakeToolchain
+CMakeDeps
+
+[options]
+zydis/*:shared=False
