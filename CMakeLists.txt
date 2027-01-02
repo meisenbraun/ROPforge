@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.15)
 
-project(ropforge LANGUAGES CXX)
+# C is enabled so CMAKE_C_COMPILER (the gcc driver) is available to assemble
+# and link the test fixture (test.s) below.
+project(ropforge LANGUAGES CXX C)
 
 if(NOT CMAKE_BUILD_TYPE)
   set(CMAKE_BUILD_TYPE Release)
